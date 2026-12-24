@@ -95,7 +95,7 @@ Mounts virtual fs's, spins up the layers, and handles PID 1 control over to the 
 | <img src='https://avatars.githubusercontent.com/u/74541097?v=4' width='30' height='30'> | [agusbs](https://github.com/agusbs) | 2 |
 | <img src='https://avatars.githubusercontent.com/u/289202987?v=4' width='30' height='30'> | [TurkoyunkraliYT](https://github.com/TurkoyunkraliYT) | 1 |
 
-*Last updated: 2026-12-23 03:52:58 UTC*
+*Last updated: 2026-12-24 03:56:08 UTC*
 <!-- FOLLOWERS_LIST_END -->
 
 ## GitHub Stats
